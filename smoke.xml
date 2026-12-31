@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="QKart Smoke Suite">
+ <test name="Home page smoke">
+  <parameter name="browser" value="chromium"/>
+  <classes>
+   <class name="tests.Class1_UIElementsTest"/>
+   <class name="tests.Class2_ImageLinkCountTest"/>
+   <class name="tests.Class3_PageValidationTest"/>
+  </classes>
+ </test>
+</suite>
