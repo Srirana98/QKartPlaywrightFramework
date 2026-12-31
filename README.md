@@ -4,10 +4,6 @@ Training application: https://crio-qkart-frontend-qa.vercel.app/
 
 This is the Playwright Java equivalent of the QKart Selenium assignment. Java 17, Playwright 1.49.0, Maven, TestNG 7.9.0 and Page Object Model. There is no Selenium or WebDriverManager dependency. Bundled Chromium and Firefox are used for parallel execution. Confirm the Playwright substitution with the trainer because the original assignment names Selenium and implicit waits.
 
-## From scratch or import
-
-The **STEP_BY_STEP_GUIDE.md** contains every source/config file in creation order, explanations, executable commands for Windows, Eclipse instructions, testing and Git submission. For a quick start: extract ZIP; Eclipse > File > Import > Maven > Existing Maven Projects > select this folder. Right-click project > Maven > Update Project.
-
 ## Run
 
 Install JDK 17, Maven 3.9.x, Eclipse and Git. In Command Prompt or PowerShell, change to the directory containing pom.xml.
